@@ -24,3 +24,6 @@ $ curl 'http://127.0.0.1:9118/wechat_login' -H Content-Type:application/json -v 
 
 # 其他接口
     见 api.py 中 @app.route。
+
+# 许可证
+本项目采用 [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) 许可证。
